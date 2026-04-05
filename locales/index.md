@@ -1,4 +1,5 @@
 * [Cymraeg](cy/)
+* [Deutsch](de/)
 * [English](en/)
 * [Española](es/)
 * [Français](fr/)
